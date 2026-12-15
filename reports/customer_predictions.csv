@@ -1,0 +1,3 @@
+Customer,Purchase_Prediction,Purchase_Probability,Purchase_Decision
+Customer 1,1,0.9761500320804672,Likely to Purchase
+Customer 2,0,0.04109635102920709,Unlikely to Purchase
